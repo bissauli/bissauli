@@ -1,7 +1,7 @@
 <h1 align="center">~ 𝓦𝓮𝓵𝓬𝓸𝓶𝓮 𝓽𝓸 𝓶𝔂 𝓟𝓻𝓸𝓯𝓲𝓵𝓮 ~</h1>
 
 <p align="center">
-  <code>==================================================</code>
+  <img src="./divider_4_ornamental.png" width="460" alt="" />
 </p>
 
 <div align="center">
@@ -13,7 +13,7 @@
 <br>
 
 <p align="center">
-  <code>~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~</code>
+  <img src="./divider_1_rombos.png" width="380" alt="" />
 </p>
 
 <h2 align="center">~ 𝓐𝓫𝓸𝓾𝓽 𝓶𝓮 ~</h2>
@@ -29,11 +29,10 @@
 </blockquote>
 
 <br clear="all" />
+<br>
 
 <p align="center">
-  <code>+----------------------------------------------+</code><br>
-  <code>|  //  //  //  //  //  //  //  //  //  //  //  |</code><br>
-  <code>+----------------------------------------------+</code>
+  <img src="./divider_1_rombos.png" width="380" alt="" />
 </p>
 
 <h2 align="center">~ 𝓚𝓷𝓸𝔀𝓵𝓮𝓭𝓰𝓮 ~</h2>
@@ -57,9 +56,10 @@
 </p>
 
 <br clear="all" />
+<br>
 
 <p align="center">
-  <code>-=- -=- -=- -=- -=- -=- -=- -=- -=- -=- -=-</code>
+  <img src="./divider_1_rombos.png" width="380" alt="" />
 </p>
 
 <h2 align="center">~ 𝓓𝓮𝓿 𝓛𝓸𝓰 ~</h2>
@@ -74,7 +74,7 @@
 <br>
 
 <p align="center">
-  <code>~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~*~</code>
+  <img src="./divider_1_rombos.png" width="380" alt="" />
 </p>
 
 <div align="center">
@@ -87,8 +87,6 @@
   <img src="https://komarev.com/ghpvc/?username=bissauli&label=VISITORS&color=478cbf&style=for-the-badge" alt="Profile views" />
   <br><br>
   <code>[ bissauli // powered by godot &amp; trial-and-error ]</code>
+  <br><br>
+  <img src="./divider_6_ramita.png" width="420" alt="" />
 </div>
-
-<p align="center">
-  <code>==================================================</code>
-</p>
