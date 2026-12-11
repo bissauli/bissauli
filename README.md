@@ -1,13 +1,7 @@
 <div align="center">
-  <img src="./bissauli_logo.gif" width="460" alt="bissauli" />
-</div>
-
-<p align="center">
-  <img src="./divider_top.png" width="460" alt="" />
-</p>
-
-<div align="center">
   <img src="./bissauli_banner.gif" width="540" alt="bissauli banner" />
+  <br><br>
+  <img src="./bissauli_logo.gif" width="420" alt="bissauli" />
   <br><br>
   <kbd>STATUS: ONLINE</kbd> &nbsp; <kbd>ENGINE: GODOT</kbd> &nbsp; <kbd>FOCUS: GAME DEV</kbd>
 </div>
@@ -15,28 +9,29 @@
 <br>
 
 <p align="center">
-  <img src="./divider_mid.png" width="380" alt="" />
+  <img src="./divider_top.png" width="460" alt="" />
 </p>
 
 <h2 align="center">~ 𝓐𝓫𝓸𝓾𝓽 𝓶𝓮 ~</h2>
 
 <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWR4ZXp2cTl3Y29tMGo1aHV5dG1oMHdkNnZ6ODZyOHR3MDBmYW90aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SQQPb9Wppkib2F34Sx/giphy.gif" align="right" width="205" />
 
-```gdscript
-# [x] profile.gd // bissauli                   [-][ ]
-
-extends Node
-
-const USER := "bissauli"
-const ENGINE := "Godot"
-
-var focus := ["Game Development", "Small Prototypes"]
-var status := "Making things work"
-var goal := "Building & shipping something playable"
-
-func _ready() -> void:
-    print("Welcome to my profile.")
-```
+<pre>
++----------------------------------------------------+
+|  bissauli // status.log                     [_][X] |
++----------------------------------------------------+
+|                                                    |
+|  hey, i'm bissauli.                                |
+|                                                    |
+|  i mostly mess around in Godot, break stuff that   |
+|  was working five minutes ago, and figure things   |
+|  out by pure trial and error.                      |
+|                                                    |
+|  if a repo looks half-finished, it probably is.    |
+|  always down to test weird ideas as i go.          |
+|                                                    |
++----------------------------------------------------+
+</pre>
 
 <br clear="all" />
 <br>
@@ -77,9 +72,9 @@ func _ready() -> void:
 </h2>
 
 <p align="center">
-  <img src="https://github.com/bissauli/github-stats/blob/master/generated/overview.svg#gh-dark-mode-only" alt="status" width="340" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/bissauli/github-stats/blob/master/generated/languages.svg#gh-dark-mode-only" alt="languages" width="340" />
+  <img src="https://github-stats-extended.vercel.app/api?username=bissauli&show_icons=true&bg_color=0d1117&title_color=F2C14E&icon_color=C8232C&text_color=e6edf3&border_color=30363d" height="165" alt="GitHub stats" />
+  &nbsp;&nbsp;
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=bissauli&layout=compact&bg_color=0d1117&title_color=F2C14E&text_color=e6edf3&border_color=30363d" height="165" alt="Top languages" />
 </p>
 
 <br>
@@ -91,14 +86,14 @@ func _ready() -> void:
 <h2 align="center">~ 𝓓𝓮𝓿 𝓛𝓸𝓰 ~</h2>
 
 <pre>
-+------------------------------------------------+
-| [x]  notes.txt // dev_log                [-][] |
-+------------------------------------------------+
-|  [x] Set up Godot workspace &amp; scenes           |
-|  [~] Prototyping small game ideas              |
-|  [~] Breaking things &amp; fixing them later       |
-|  [ ] Ship something playable                   |
-+------------------------------------------------+
++----------------------------------------------------+
+|  notes.txt // dev_log                       [_][X] |
++----------------------------------------------------+
+|  [x] Set up Godot workspace &amp; scenes               |
+|  [~] Prototyping small game ideas                  |
+|  [~] Breaking things &amp; fixing them later           |
+|  [ ] Finish one without starting three new ones    |
++----------------------------------------------------+
 </pre>
 
 <br>
