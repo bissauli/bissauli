@@ -98,7 +98,3 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=bissauli&label=VISITORS&color=be4222&style=for-the-badge" alt="Profile views" />
 </p>
-
-<p align="center"><sub>
-  Catherine Portillo is from <a href="https://godotengine.org/showcase/until-then" title="See it in the Godot showcase">Until Then</a> by Polychroma Games, a game made in Godot.
-</sub></p>
