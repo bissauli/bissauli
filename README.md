@@ -12,6 +12,31 @@
 <h3 align="center" id="games"><a href="#games"><img src="./assets/h-games.webp" width="31%" alt="Games" /></a></h3>
 
 <p align="center">
+  <a href="https://github.com/bissauli/93.7" title="See A whisper and a sigh"><img src="./assets/card-whisper-and-a-sigh.webp" width="100%" alt="A whisper and a sigh, for PC. Story and Explore. A photo develops from pencil to watercolour and comes alive." /></a>
+</p>
+
+<p align="center">
+  <b>A whisper and a sigh</b>: a short watercolour game about letting someone go without ceasing to love them.<br>
+  A story in four stanzas, and a tiny planet to wander with an instant camera.<br>
+  <a href="https://github.com/bissauli/93.7#readme" title="Pictures and details"><b>See the game</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/bissauli/93.7">Source</a>
+</p>
+
+<div align="center"><details>
+<summary title="Open the A whisper and a sigh notes"><b>What is in it and how it is built</b></summary>
+<br>
+<table>
+  <tr><td><b>Story</b></td><td>One gesture, hold and let go, that means something different in each stanza</td></tr>
+  <tr><td><b>Explore</b></td><td>Six places on a planet you can walk around, day and night, with 35 things to photograph</td></tr>
+  <tr><td><b>Engine</b></td><td>Godot 4.7, exported to Windows and the web</td></tr>
+  <tr><td><b>Art</b></td><td>Ink and watercolour shaders; plants, fish and paper drawn by a Python script</td></tr>
+  <tr><td><b>Sound</b></td><td>Generated in code</td></tr>
+</table>
+</details></div>
+
+<br>
+
+<p align="center">
   <a href="https://bissauli.github.io/Paloma-Retoma/" title="Play Paloma Retoma in your browser"><img src="./assets/card-paloma-retoma.webp" width="100%" alt="Paloma Retoma, for PC and phone. Play in browser." /></a>
 </p>
 
@@ -81,7 +106,7 @@
 
 <h3 align="center" id="toolbox"><a href="#toolbox"><img src="./assets/h-toolbox.webp" width="41%" alt="Toolbox" /></a></h3>
 
-<p align="center"><a href="https://github.com/bissauli?tab=repositories" title="See what I am working on"><img src="./assets/toolbox-tv.webp" width="99.9%" align="top" alt="Cathy Portillo typing on her laptop, on an old TV between books" /></a><br><a href="https://godotengine.org" title="Godot: the engine behind all three games"><img src="./assets/toolbox-1.webp" width="26.327%" align="top" alt="Godot" /></a><a href="https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/index.html" title="GDScript: gameplay, UI and tools"><img src="./assets/toolbox-2.webp" width="23.653%" align="top" alt="GDScript" /></a><a href="https://www.blender.org" title="Blender: models, animation and renders"><img src="./assets/toolbox-3.webp" width="23.474%" align="top" alt="Blender" /></a><a href="https://www.python.org" title="Python: Blender scripts and asset generators"><img src="./assets/toolbox-4.webp" width="26.446%" align="top" alt="Python" /></a><br><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="./assets/toolbox-5.webp" width="26.327%" align="top" alt="JavaScript" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML"><img src="./assets/toolbox-6.webp" width="23.653%" align="top" alt="HTML" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS"><img src="./assets/toolbox-7.webp" width="23.474%" align="top" alt="CSS" /></a><a href="https://git-scm.com" title="Git"><img src="./assets/toolbox-8.webp" width="26.446%" align="top" alt="Git" /></a></p>
+<p align="center"><a href="https://github.com/bissauli?tab=repositories" title="See what I am working on"><img src="./assets/toolbox-tv.webp" width="99.9%" align="top" alt="Cathy Portillo typing on her laptop, on an old TV between books" /></a><br><a href="https://godotengine.org" title="Godot: the engine behind all four games"><img src="./assets/toolbox-1.webp" width="26.327%" align="top" alt="Godot" /></a><a href="https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/index.html" title="GDScript: gameplay, UI and tools"><img src="./assets/toolbox-2.webp" width="23.653%" align="top" alt="GDScript" /></a><a href="https://www.blender.org" title="Blender: models, animation and renders"><img src="./assets/toolbox-3.webp" width="23.474%" align="top" alt="Blender" /></a><a href="https://www.python.org" title="Python: Blender scripts and asset generators"><img src="./assets/toolbox-4.webp" width="26.446%" align="top" alt="Python" /></a><br><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="./assets/toolbox-5.webp" width="26.327%" align="top" alt="JavaScript" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML"><img src="./assets/toolbox-6.webp" width="23.653%" align="top" alt="HTML" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS"><img src="./assets/toolbox-7.webp" width="23.474%" align="top" alt="CSS" /></a><a href="https://git-scm.com" title="Git"><img src="./assets/toolbox-8.webp" width="26.446%" align="top" alt="Git" /></a></p>
 
 <h3 align="center" id="devlog"><a href="#devlog"><img src="./assets/h-devlog.webp" width="41%" alt="Dev log" /></a></h3>
 
