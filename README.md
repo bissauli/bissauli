@@ -66,7 +66,7 @@
 </p>
 
 <p align="center">
-  <b>AI Empire</b>: a first-person sim about building PCs and server racks by hand, with cabling, undo and save/load.<br>
+  <b>AI Empire</b>: a first-person garage sim: build PCs and server racks by hand, train your own small AIs on them and earn money to grow.<br>
   In development &nbsp;·&nbsp;
   <a href="https://github.com/bissauli/AI-empire">Source</a>
 </p>
@@ -75,10 +75,10 @@
 <summary title="Open the AI Empire notes"><b>How it is built</b></summary>
 <br>
 <table>
-  <tr><td><b>Engine</b></td><td>Godot 4.8, targeting desktop browsers</td></tr>
-  <tr><td><b>Build system</b></td><td>Slots and connectors with compatibility checks, 50-step undo and redo, save and load</td></tr>
-  <tr><td><b>Cables</b></td><td>Simulated, routed by hand from port to port</td></tr>
-  <tr><td><b>Assets</b></td><td>Blender to Godot pipeline driven by naming rules</td></tr>
+  <tr><td><b>Engine</b></td><td>Godot 4.8, a downloadable PC game</td></tr>
+  <tr><td><b>Build system</b></td><td>Parts modelled at real size, seated in real sockets with compatibility checks</td></tr>
+  <tr><td><b>AI</b></td><td>A real word predictor that learns from the sentences you give it</td></tr>
+  <tr><td><b>Assets</b></td><td>Blender to Godot pipeline, with three levels of detail per PC part</td></tr>
 </table>
 </details></div>
 
