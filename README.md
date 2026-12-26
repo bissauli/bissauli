@@ -12,12 +12,12 @@
 <h3 align="center" id="games"><a href="#games"><img src="./assets/h-games.webp" width="31%" alt="Games" /></a></h3>
 
 <p align="center">
-  <a href="https://github.com/bissauli/93.7" title="See A whisper and a sigh"><img src="./assets/card-whisper-and-a-sigh.webp" width="100%" alt="A whisper and a sigh, for PC. Story and Explore. A photo develops from pencil to watercolour and comes alive." /></a>
+  <a href="https://github.com/bissauli/93.7" title="See A whisper and a sigh"><img src="./assets/card-whisper-and-a-sigh.webp" width="100%" alt="A whisper and a sigh, for PC. Explore. A photo develops from pencil to watercolour and comes alive." /></a>
 </p>
 
 <p align="center">
-  <b>A whisper and a sigh</b>: a short watercolour game about letting someone go without ceasing to love them.<br>
-  A story in four stanzas, and a tiny planet to wander with an instant camera.<br>
+  <b>A whisper and a sigh</b>: a small exploration game.<br>
+  Walk around a tiny watercolour planet and photograph what you find.<br>
   <a href="https://github.com/bissauli/93.7#readme" title="Pictures and details"><b>See the game</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/bissauli/93.7">Source</a>
 </p>
@@ -26,7 +26,6 @@
 <summary title="Open the A whisper and a sigh notes"><b>What is in it and how it is built</b></summary>
 <br>
 <table>
-  <tr><td><b>Story</b></td><td>One gesture, hold and let go, that means something different in each stanza</td></tr>
   <tr><td><b>Explore</b></td><td>Six places on a planet you can walk around, day and night, with 35 things to photograph</td></tr>
   <tr><td><b>Engine</b></td><td>Godot 4.7, exported to Windows and the web</td></tr>
   <tr><td><b>Art</b></td><td>Ink and watercolour shaders; plants, fish and paper drawn by a Python script</td></tr>
@@ -110,7 +109,7 @@
 
 <h3 align="center" id="devlog"><a href="#devlog"><img src="./assets/h-devlog.webp" width="41%" alt="Dev log" /></a></h3>
 
-<p align="center"><a href="#games" title="Back to the games"><img src="./assets/devlog-1.webp" width="22.702%" align="top" alt="A photo of Cathy listening to music with her headphones" /></a><a href="https://bissauli.github.io/Paloma-Retoma/" title="Play Paloma Retoma"><img src="./assets/devlog-2.webp" width="18.185%" align="top" alt="Done: Paloma Retoma live on PC and phone." /></a><a href="https://bissauli.itch.io/censor-it" title="Play Censor IT! on itch.io"><img src="./assets/devlog-3.webp" width="18.185%" align="top" alt="Done: Censor IT! live in the browser." /></a><a href="https://github.com/bissauli/93.7" title="See A whisper and a sigh"><img src="./assets/devlog-4.webp" width="18.185%" align="top" alt="Done: A whisper and a sigh, Story and Explore." /></a><a href="https://github.com/bissauli/AI-empire" title="See AI Empire"><img src="./assets/devlog-5.webp" width="22.642%" align="top" alt="Now: AI Empire, in development." /></a></p>
+<p align="center"><a href="#games" title="Back to the games"><img src="./assets/devlog-1.webp" width="22.702%" align="top" alt="A photo of Cathy listening to music with her headphones" /></a><a href="https://bissauli.github.io/Paloma-Retoma/" title="Play Paloma Retoma"><img src="./assets/devlog-2.webp" width="18.185%" align="top" alt="Done: Paloma Retoma live on PC and phone." /></a><a href="https://bissauli.itch.io/censor-it" title="Play Censor IT! on itch.io"><img src="./assets/devlog-3.webp" width="18.185%" align="top" alt="Done: Censor IT! live in the browser." /></a><a href="https://github.com/bissauli/93.7" title="See A whisper and a sigh"><img src="./assets/devlog-4.webp" width="18.185%" align="top" alt="Done: A whisper and a sigh, Explore." /></a><a href="https://github.com/bissauli/AI-empire" title="See AI Empire"><img src="./assets/devlog-5.webp" width="22.642%" align="top" alt="Now: AI Empire, in development." /></a></p>
 
 <h3 align="center" id="stats"><a href="#stats"><img src="https://media.giphy.com/media/SSWmGVbh7ctgxZavhc/giphy.gif" width="9%" alt="" /></a><a href="#stats"><img src="./assets/h-stats.webp" width="29%" alt="Stats" /></a></h3>
 
