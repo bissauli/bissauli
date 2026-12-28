@@ -17,7 +17,8 @@
 
 <p align="center">
   <b>A whisper and a sigh</b>: a small exploration game.<br>
-  Walk around a tiny watercolour planet and photograph what you find.<br>
+  <i>A small tribute to Syd Matters.</i><br>
+  Grow up out of the water, then walk around a tiny watercolour planet and photograph what you find.<br>
   <a href="https://github.com/bissauli/93.7#readme" title="Pictures and details"><b>See the game</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/bissauli/93.7">Source</a>
 </p>
@@ -26,10 +27,11 @@
 <summary title="Open the A whisper and a sigh notes"><b>What is in it and how it is built</b></summary>
 <br>
 <table>
-  <tr><td><b>Explore</b></td><td>Six places on a planet you can walk around, day and night, with 35 things to photograph</td></tr>
-  <tr><td><b>Engine</b></td><td>Godot 4.7, exported to Windows and the web</td></tr>
-  <tr><td><b>Art</b></td><td>Ink and watercolour shaders; plants, fish and paper drawn by a Python script</td></tr>
-  <tr><td><b>Sound</b></td><td>Generated in code</td></tr>
+  <tr><td><b>Explore</b></td><td>Six places on a planet you can walk around, day and night, with 34 things to photograph</td></tr>
+  <tr><td><b>New in 1.7</b></td><td>End &amp; start again, five cassettes and a Walkman, an album that opens, going back in time, saves</td></tr>
+  <tr><td><b>Engine</b></td><td>Godot 4.7, for Windows and the web</td></tr>
+  <tr><td><b>Art</b></td><td>Ink and watercolour shaders, objects modelled in Blender; plants, fish and paper drawn by a Python script</td></tr>
+  <tr><td><b>Sound</b></td><td>Real recordings, all CC0</td></tr>
 </table>
 </details></div>
 
